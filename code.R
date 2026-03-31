@@ -79,6 +79,15 @@ summary(model3)
 exp(model3$coefficients)
 exp(confint.default(model3))
 
+# testing for confounding
+
+# age
+(exp(model3$coefficients)["age"] - exp(model1$coefficients)["age"]) / exp(model3$coefficients)["age"]
+
+
+# smoker
+(exp(model3$coefficients)["smokerYes"] - exp(model2$coefficients)["smokerYes"]) / exp(model3$coefficients)["smokerYes"]
+
 
 # checking residuals
 binnedplot(fitted(model3), 
