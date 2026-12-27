@@ -89,7 +89,7 @@ exp(confint.default(model3))
 (exp(model3$coefficients)["smokerYes"] - exp(model2$coefficients)["smokerYes"]) / exp(model3$coefficients)["smokerYes"]
 
 
-# checking residuals
+checking residuals
 binnedplot(fitted(model3), 
            residuals(model3, type = "response"), 
            nclass = NULL, 
